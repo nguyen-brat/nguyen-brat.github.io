@@ -8,7 +8,7 @@ const done = chapters.filter((c) => c.data.status === 'done').length;
 ---
 <Layout title="Home">
   <h1>AWS Reading Course</h1>
-  <p>Read-only version of the Udemy course <em>AWS Architecting: The Ultimate Course</em>: {chapters.length} chapters in course order, each with a cheat sheet, comparison tables, diagrams and practice questions. {done} of {chapters.length} chapters written.</p>
+  <p>Read-only version of the Udemy course <em>AWS Architecting: The Ultimate Course</em>: 60 chapters in course order plus {chapters.length - 60} exam-extra chapters (SAA-C03 and SAP-C03 topics the course does not cover), each with a cheat sheet, comparison tables, diagrams and practice questions. {done} of {chapters.length} chapters written.</p>
   {parts.map((p) => (
     <section>
       <h2>{p.name}</h2>

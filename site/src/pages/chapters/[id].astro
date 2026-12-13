@@ -15,7 +15,7 @@ const d = entry.data;
   <p class="meta">{d.part} · {d.kind === 'lab' ? 'Lab' : 'Chapter'} {d.section} · about {d.readingTime} min read</p>
   <h1>{d.title}</h1>
   <details class="lectures">
-    <summary>Course lectures covered ({d.lectures.length})</summary>
+    <summary>{d.section > 60 ? 'Exam topics covered' : 'Course lectures covered'} ({d.lectures.length})</summary>
     <ul>{d.lectures.map((l) => <li>{l}</li>)}</ul>
   </details>
   <article class="prose"><Content /></article>

@@ -73,7 +73,9 @@ flowchart LR
 | Secure | [IAM](/chapters/04-aws-identity-and-access-management-iam/), [VPC basics](/chapters/05-networking-basic/), [Security services (KMS, WAF, Shield)](/chapters/39-aws-security-services/), [Multi-account](/chapters/52-multi-account-strategy/), [VPC endpoints](/chapters/29-aws-networking-services-vpc-endpoints/), [PrivateLink](/chapters/33-aws-networking-services-aws-privatelink/) |
 | Resilient | [Auto Scaling](/chapters/26-aws-auto-scaling/), [Messaging](/chapters/37-aws-serverless-services-messaging-services/), [RDS](/chapters/20-aws-database-services-amazon-rds/), [Aurora](/chapters/21-aws-database-services-amazon-aurora/), [Disaster recovery](/chapters/53-aws-disaster-recovery/), [Monitoring](/chapters/28-aws-monitoring-amazon-cloudwatch-and-aws-cloudtrai/) |
 | High-performing | [EC2](/chapters/06-aws-compute-services-amazon-ec2/), [Lambda and containers](/chapters/08-aws-computes-aws-lambda-and-containers/), [EBS](/chapters/10-aws-storage-services-aws-ebs/), [EFS and FSx](/chapters/12-aws-storage-services-amazon-efs-and-fsx/), [S3](/chapters/14-aws-storage-services-amazon-s3/), [DynamoDB](/chapters/23-aws-database-services-amazon-dynamodb/), [Caching](/chapters/24-aws-database-caching-and-migration/), [Edge](/chapters/48-aws-edge-services/), [Serverless](/chapters/35-aws-serverless-services-lambda-and-dynamodb-and-ap/), [Transit Gateway](/chapters/31-aws-networking-services-aws-transit-gateway/), [Hybrid](/chapters/32-aws-networking-services-hybrid-connections/) |
-| Cost-optimized | Pricing notes in every chapter: [EC2 purchase options](/chapters/06-aws-compute-services-amazon-ec2/), [S3 classes](/chapters/14-aws-storage-services-amazon-s3/), [Data transfer](/chapters/34-aws-data-transfer/), [Aurora billing](/chapters/21-aws-database-services-amazon-aurora/) |
+| Cost-optimized | Pricing notes in every chapter: [EC2 purchase options](/chapters/06-aws-compute-services-amazon-ec2/), [S3 classes](/chapters/14-aws-storage-services-amazon-s3/), [Data transfer](/chapters/34-aws-data-transfer/), [Aurora billing](/chapters/21-aws-database-services-amazon-aurora/), [Cost at scale](/chapters/79-cost-optimization-at-scale/) |
+
+**The course does not cover every in-scope service.** Kinesis, Redshift, EMR, OpenSearch, Step Functions, Cognito, Directory Service, CloudHSM, Network Firewall, Config, Systems Manager, migration tools and more are in the **Exam Extras** chapters 61–81. [The exam map](/chapters/82-exam-map-saa-c03-and-sap-c03-coverage/) lists every in-scope service with the chapter that teaches it.
 
 ### Keyword to service cheat sheet
 
@@ -143,7 +145,7 @@ flowchart LR
 ```
 *Four weeks at about 1 hour a day is a realistic side-goal pace.*
 
-1. Read the domain chapters in the table; redo one lab per domain.
+1. Read the domain chapters in the table, then the Exam Extras marked SAA in the [exam map](/chapters/82-exam-map-saa-c03-and-sap-c03-coverage/). Redo one lab per domain.
 2. Take a practice test untimed, then timed.
 3. Repeat weak chapters; stop when you score comfortably above the pass level repeatedly.
 
@@ -154,6 +156,7 @@ flowchart LR
 - Never leave a question blank: no penalty for guessing.
 - Keywords: decouple SQS, ordered FIFO, fan-out SNS, cache ElastiCache/DAX, S3 and DynamoDB private access via gateway endpoint.
 - Qualifiers win: least ops = managed; cheapest = right purchase option; HA = multi-AZ.
+- Services the course skips are in chapters 61–81. The [exam map](/chapters/82-exam-map-saa-c03-and-sap-c03-coverage/) is the checklist.
 - Check the current exam guide and price before booking.
 
 ## AWS docs

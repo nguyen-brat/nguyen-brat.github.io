@@ -5,7 +5,7 @@ import { z } from 'astro/zod';
 const chapters = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/chapters' }),
   schema: z.object({
-    section: z.number().int().min(1).max(60),
+    section: z.number().int().min(1),
     title: z.string(),
     part: z.string(),
     kind: z.enum(['concept', 'lab', 'intro']),
