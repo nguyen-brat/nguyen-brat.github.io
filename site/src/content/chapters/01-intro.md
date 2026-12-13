@@ -1,5 +1,6 @@
 ---
 section: 1
+courseSection: 1
 title: "Intro"
 part: "Getting Started"
 kind: intro

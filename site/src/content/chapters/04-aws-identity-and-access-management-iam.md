@@ -1,5 +1,6 @@
 ---
 section: 4
+courseSection: 4
 title: "AWS Identity & Access Management (IAM)"
 part: "Identity & Access"
 kind: concept
@@ -99,7 +100,7 @@ Setup for every lab (the "IMPORTANT" lectures):
 4. Sign in as `lab-admin` and **assign an MFA device** (Security credentials).
 5. Need the CLI? Prefer `aws login`. Otherwise create an access key once, then `aws configure --profile lab` and `aws sts get-caller-identity --profile lab`.
 
-At a company using Organizations, use IAM Identity Center instead ([Multi-Account Strategy](/chapters/52-multi-account-strategy/)).
+At a company using Organizations, use IAM Identity Center instead ([Multi-Account Strategy](/chapters/69-multi-account-strategy/)).
 
 ### Users, groups, policies
 
@@ -299,7 +300,7 @@ Pick a role for anything on AWS. Pick a user only when long-term keys are unavoi
 
 - Write least-privilege policies scoped to ARNs, never `*` on `*`.
 - Debug AccessDenied: read the message (caller, action, resource, explicit or implicit), then run `aws sts get-caller-identity`. Many bugs are the wrong profile.
-- Mistakes: keys in Git, trust with `"AWS": "*"`, root for daily work, expecting a boundary or SCP to grant. If a key leaks, deactivate it, check CloudTrail ([CloudWatch and CloudTrail](/chapters/28-aws-monitoring-amazon-cloudwatch-and-aws-cloudtrai/)), delete it.
+- Mistakes: keys in Git, trust with `"AWS": "*"`, root for daily work, expecting a boundary or SCP to grant. If a key leaks, deactivate it, check CloudTrail ([CloudWatch and CloudTrail](/chapters/35-aws-monitoring-amazon-cloudwatch-and-aws-cloudtrai/)), delete it.
 - Day-one defaults: root MFA, no root keys, one MFA admin, permissions via groups or roles, Billing access on, CloudTrail on, IAM Access Analyzer on.
 - IAM costs nothing. A leaked key does.
 

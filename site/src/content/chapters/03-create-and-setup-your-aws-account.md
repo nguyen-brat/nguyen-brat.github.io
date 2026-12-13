@@ -1,5 +1,6 @@
 ---
 section: 3
+courseSection: 3
 title: "Create & Setup Your AWS Account"
 part: "Getting Started"
 kind: concept

@@ -1,6 +1,6 @@
 # AWS Reading Course
 
-A read-only version of the Udemy course *AWS Architecting: The Ultimate Course*: chapters grouped by topic. Chapters 1-60 match the course sections; chapters 61-82 add SAA-C03 and SAP-C03 topics the course skips and sit next to the related course chapters. Each has diagrams, comparison tables, a cheat sheet and practice questions, plus a glossary, a "which service for which job" guide and interview questions.
+A read-only version of the Udemy course *AWS Architecting: The Ultimate Course*: 82 chapters grouped by topic and numbered in reading order. Course chapters carry their Udemy section number (`courseSection`); the others add SAA-C03 and SAP-C03 topics the course skips and sit next to the related course chapters. Each has diagrams, comparison tables, a cheat sheet and practice questions, plus a glossary, a "which service for which job" guide and interview questions.
 
 ## Run it
 

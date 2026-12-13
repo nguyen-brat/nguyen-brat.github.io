@@ -1,5 +1,6 @@
 ---
 section: 2
+courseSection: 2
 title: "Architecting Foundations"
 part: "Getting Started"
 kind: concept

@@ -7,7 +7,6 @@
     "build": "node scripts/check-content.mjs && astro build && pagefind --site dist",
     "build:draft": "node scripts/check-content.mjs --allow-stubs && astro build && pagefind --site dist",
     "preview": "astro preview",
-    "scaffold": "node scripts/scaffold-chapters.mjs",
     "check": "node scripts/check-content.mjs",
     "test": "node --test scripts/*.test.mjs"
   },
