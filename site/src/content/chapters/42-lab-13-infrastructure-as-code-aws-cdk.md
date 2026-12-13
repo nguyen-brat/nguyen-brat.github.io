@@ -1,7 +1,7 @@
 ---
 section: 42
 title: "LAB 13- Infrastructure as Code - AWS CDK"
-part: "Security & Infrastructure as Code"
+part: "IaC & CI/CD"
 kind: lab
 status: done
 readingTime: 7

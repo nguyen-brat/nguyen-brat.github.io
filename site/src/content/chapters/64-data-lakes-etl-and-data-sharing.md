@@ -1,7 +1,7 @@
 ---
 section: 64
 title: "Data Lakes, ETL & Data Sharing"
-part: "Beyond the Course: Containers & Data"
+part: "Data & Analytics"
 kind: concept
 status: done
 readingTime: 10

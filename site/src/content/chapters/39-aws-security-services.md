@@ -1,7 +1,7 @@
 ---
 section: 39
 title: "AWS Security Services"
-part: "Security & Infrastructure as Code"
+part: "Security & Data Protection"
 kind: concept
 status: done
 readingTime: 9

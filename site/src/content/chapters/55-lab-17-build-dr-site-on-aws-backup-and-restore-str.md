@@ -1,7 +1,7 @@
 ---
 section: 55
 title: "LAB 17 - Build DR Site on AWS - Backup & Restore Strategy"
-part: "Disaster Recovery"
+part: "Resilience, DR & Migration"
 kind: lab
 status: done
 readingTime: 8

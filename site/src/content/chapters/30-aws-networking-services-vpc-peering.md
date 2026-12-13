@@ -1,7 +1,7 @@
 ---
 section: 30
 title: "AWS Networking Services - VPC Peering"
-part: "Advanced Networking & Data Transfer"
+part: "Advanced Networking & Hybrid"
 kind: concept
 status: done
 readingTime: 7

@@ -1,7 +1,7 @@
 ---
 section: 74
 title: "CI/CD, IaC & Deployment Strategies at Scale"
-part: "Beyond the Course: Operations, Networking & Storage"
+part: "IaC & CI/CD"
 kind: concept
 status: done
 readingTime: 11

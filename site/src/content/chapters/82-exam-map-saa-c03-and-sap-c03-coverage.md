@@ -1,7 +1,7 @@
 ---
 section: 82
 title: "Exam Map: SAA-C03 & SAP-C03 Coverage"
-part: "Beyond the Course: Migration, Cost, Resilience & AI"
+part: "Capstone & Exam Prep"
 kind: intro
 status: done
 readingTime: 8

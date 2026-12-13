@@ -1,7 +1,7 @@
 ---
 section: 41
 title: "LAB 13 - Infrastructure as Code - AWS CloudFormation"
-part: "Security & Infrastructure as Code"
+part: "IaC & CI/CD"
 kind: lab
 status: done
 readingTime: 9

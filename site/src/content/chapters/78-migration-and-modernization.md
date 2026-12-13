@@ -1,7 +1,7 @@
 ---
 section: 78
 title: "Migration & Modernization"
-part: "Beyond the Course: Migration, Cost, Resilience & AI"
+part: "Resilience, DR & Migration"
 kind: concept
 status: done
 readingTime: 10

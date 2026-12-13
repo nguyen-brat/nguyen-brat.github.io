@@ -75,7 +75,7 @@ flowchart LR
 | High-performing | [EC2](/chapters/06-aws-compute-services-amazon-ec2/), [Lambda and containers](/chapters/08-aws-computes-aws-lambda-and-containers/), [EBS](/chapters/10-aws-storage-services-aws-ebs/), [EFS and FSx](/chapters/12-aws-storage-services-amazon-efs-and-fsx/), [S3](/chapters/14-aws-storage-services-amazon-s3/), [DynamoDB](/chapters/23-aws-database-services-amazon-dynamodb/), [Caching](/chapters/24-aws-database-caching-and-migration/), [Edge](/chapters/48-aws-edge-services/), [Serverless](/chapters/35-aws-serverless-services-lambda-and-dynamodb-and-ap/), [Transit Gateway](/chapters/31-aws-networking-services-aws-transit-gateway/), [Hybrid](/chapters/32-aws-networking-services-hybrid-connections/) |
 | Cost-optimized | Pricing notes in every chapter: [EC2 purchase options](/chapters/06-aws-compute-services-amazon-ec2/), [S3 classes](/chapters/14-aws-storage-services-amazon-s3/), [Data transfer](/chapters/34-aws-data-transfer/), [Aurora billing](/chapters/21-aws-database-services-amazon-aurora/), [Cost at scale](/chapters/79-cost-optimization-at-scale/) |
 
-**The course does not cover every in-scope service.** Kinesis, Redshift, EMR, OpenSearch, Step Functions, Cognito, Directory Service, CloudHSM, Network Firewall, Config, Systems Manager, migration tools and more are in the **Beyond the Course** chapters 61–81. They are required exam reading, not optional extras. [The exam map](/chapters/82-exam-map-saa-c03-and-sap-c03-coverage/) lists every in-scope service with the chapter that teaches it.
+**The course does not cover every in-scope service.** Kinesis, Redshift, EMR, OpenSearch, Step Functions, Cognito, Directory Service, CloudHSM, Network Firewall, Config, Systems Manager, migration tools and more are in chapters 61–81. They are not in the Udemy course, but they are required exam reading; each one sits in the sidebar next to the course chapters on the same topic. [The exam map](/chapters/82-exam-map-saa-c03-and-sap-c03-coverage/) lists every in-scope service with the chapter that teaches it.
 
 ### Keyword to service cheat sheet
 
@@ -145,7 +145,7 @@ flowchart LR
 ```
 *Four weeks at about 1 hour a day is a realistic side-goal pace.*
 
-1. Read the domain chapters in the table, then the Beyond the Course chapters marked SAA in the [exam map](/chapters/82-exam-map-saa-c03-and-sap-c03-coverage/). Redo one lab per domain.
+1. Read the domain chapters in the table, then the chapters 61–81 marked SAA in the [exam map](/chapters/82-exam-map-saa-c03-and-sap-c03-coverage/). Redo one lab per domain.
 2. Take a practice test untimed, then timed.
 3. Repeat weak chapters; stop when you score comfortably above the pass level repeatedly.
 

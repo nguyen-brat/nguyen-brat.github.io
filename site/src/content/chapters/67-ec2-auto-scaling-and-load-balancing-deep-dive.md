@@ -1,7 +1,7 @@
 ---
 section: 67
 title: "EC2, Auto Scaling & Load Balancing Deep Dive"
-part: "Beyond the Course: Integration & Compute"
+part: "Scaling, Load Balancing & Monitoring"
 kind: concept
 status: done
 readingTime: 11

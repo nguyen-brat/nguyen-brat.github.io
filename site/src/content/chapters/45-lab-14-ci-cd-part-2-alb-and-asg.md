@@ -1,7 +1,7 @@
 ---
 section: 45
 title: "LAB 14 - CI/CD Part 2 - ALB & ASG"
-part: "CI/CD"
+part: "IaC & CI/CD"
 kind: lab
 status: done
 readingTime: 8

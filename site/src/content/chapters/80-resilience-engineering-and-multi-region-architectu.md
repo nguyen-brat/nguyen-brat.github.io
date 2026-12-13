@@ -1,7 +1,7 @@
 ---
 section: 80
 title: "Resilience Engineering & Multi-Region Architecture"
-part: "Beyond the Course: Migration, Cost, Resilience & AI"
+part: "Resilience, DR & Migration"
 kind: concept
 status: done
 readingTime: 11

@@ -1,7 +1,7 @@
 ---
 section: 26
 title: "AWS Auto Scaling"
-part: "Scaling & Monitoring"
+part: "Scaling, Load Balancing & Monitoring"
 kind: concept
 status: done
 readingTime: 9

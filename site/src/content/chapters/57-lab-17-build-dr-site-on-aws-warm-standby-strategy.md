@@ -1,7 +1,7 @@
 ---
 section: 57
 title: "LAB 17 - Build DR Site on AWS - Warm Standby Strategy"
-part: "Disaster Recovery"
+part: "Resilience, DR & Migration"
 kind: lab
 status: done
 readingTime: 8

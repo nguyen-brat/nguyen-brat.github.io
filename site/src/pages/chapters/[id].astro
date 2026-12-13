@@ -2,9 +2,12 @@
 import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import Quiz from '../../components/Quiz.astro';
+import parts from '../../data/parts.json';
 
 export async function getStaticPaths() {
-  const all = (await getCollection('chapters')).sort((a, b) => a.data.section - b.data.section);
+  const chapters = await getCollection('chapters');
+  // reading order = topic groups in parts.json, not section number
+  const all = parts.flatMap((p) => p.sections).map((n) => chapters.find((c) => c.data.section === n)).filter((c) => c !== undefined);
   return all.map((entry, i) => ({ params: { id: entry.id }, props: { entry, prev: all[i - 1], next: all[i + 1] } }));
 }
 const { entry, prev, next } = Astro.props;

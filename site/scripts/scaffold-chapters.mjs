@@ -21,7 +21,7 @@ if (chapters.length !== 60) throw new Error(`expected 60 chapters, found ${chapt
 let created = 0;
 chapters.forEach((c, i) => {
   const n = i + 1;
-  const part = parts.find((p) => n >= p.from && n <= p.to);
+  const part = parts.find((p) => p.sections.includes(n));
   if (!part) throw new Error(`section ${n} has no part`);
   const kind = /^LAB\b/i.test(c.title) ? 'lab' : INTRO.has(n) ? 'intro' : 'concept';
   const file = path.join(outDir, `${String(n).padStart(2, '0')}-${slug(c.title)}.md`);

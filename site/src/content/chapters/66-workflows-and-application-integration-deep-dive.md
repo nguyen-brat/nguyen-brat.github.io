@@ -1,7 +1,7 @@
 ---
 section: 66
 title: "Workflows & Application Integration Deep Dive"
-part: "Beyond the Course: Integration & Compute"
+part: "Serverless & Messaging"
 kind: concept
 status: done
 readingTime: 11

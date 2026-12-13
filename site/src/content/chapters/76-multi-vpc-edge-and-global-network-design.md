@@ -1,7 +1,7 @@
 ---
 section: 76
 title: "Multi-VPC, Edge & Global Network Design"
-part: "Beyond the Course: Operations, Networking & Storage"
+part: "Advanced Networking & Hybrid"
 kind: concept
 status: done
 readingTime: 11

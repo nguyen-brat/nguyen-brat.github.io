@@ -1,7 +1,7 @@
 ---
 section: 16
 title: "LAB 06 - Build A Data Lake with Amazon S3 & AWS Lake Formation"
-part: "Storage"
+part: "Data & Analytics"
 kind: lab
 status: done
 readingTime: 8

@@ -8,15 +8,15 @@ const done = chapters.filter((c) => c.data.status === 'done').length;
 ---
 <Layout title="Home">
   <h1>AWS Reading Course</h1>
-  <p>Read-only version of the Udemy course <em>AWS Architecting: The Ultimate Course</em>: 60 chapters in course order plus {chapters.length - 60} "Beyond the Course" chapters (SAA-C03 and SAP-C03 topics the course does not cover, needed for the exams), each with a cheat sheet, comparison tables, diagrams and practice questions. {done} of {chapters.length} chapters written.</p>
+  <p>Read-only version of the Udemy course <em>AWS Architecting: The Ultimate Course</em>: chapters grouped by topic. Chapters 1–60 follow the course sections; the other {chapters.length - 60} chapters (61+) add SAA-C03 and SAP-C03 topics the course does not cover, placed next to the related course chapters. Each has a cheat sheet, comparison tables, diagrams and practice questions. {done} of {chapters.length} chapters written.</p>
   {parts.map((p) => (
     <section>
       <h2>{p.name}</h2>
       <div class="grid">
-        {chapters.filter((c) => c.data.section >= p.from && c.data.section <= p.to).map((c) => (
+        {p.sections.map((n) => chapters.find((c) => c.data.section === n)).filter((c) => c !== undefined).map((c) => (
           <a class="card" href={`/chapters/${c.id}/`}>
             <strong>{c.data.section}. {c.data.title}</strong><br />
-            <span class="meta">{c.data.kind === 'lab' ? 'Lab' : 'Chapter'} · {c.data.status === 'done' ? `${c.data.readingTime} min` : 'coming soon'}</span>
+            <span class="meta">{c.data.section > 60 ? 'Beyond the course' : c.data.kind === 'lab' ? 'Lab' : 'Chapter'} · {c.data.status === 'done' ? `${c.data.readingTime} min` : 'coming soon'}</span>
           </a>
         ))}
       </div>

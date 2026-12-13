@@ -1,7 +1,7 @@
 ---
 section: 43
 title: "AWS DevOps Services"
-part: "Security & Infrastructure as Code"
+part: "IaC & CI/CD"
 kind: intro
 status: done
 readingTime: 4

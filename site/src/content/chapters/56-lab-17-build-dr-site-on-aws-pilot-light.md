@@ -1,7 +1,7 @@
 ---
 section: 56
 title: "LAB 17 - Build DR Site on AWS - Pilot Light"
-part: "Disaster Recovery"
+part: "Resilience, DR & Migration"
 kind: lab
 status: done
 readingTime: 7

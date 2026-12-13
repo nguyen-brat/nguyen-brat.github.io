@@ -1,7 +1,7 @@
 ---
 section: 32
 title: "AWS Networking Services - Hybrid Connections"
-part: "Advanced Networking & Data Transfer"
+part: "Advanced Networking & Hybrid"
 kind: concept
 status: done
 readingTime: 8

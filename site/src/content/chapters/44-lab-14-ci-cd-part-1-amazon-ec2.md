@@ -1,7 +1,7 @@
 ---
 section: 44
 title: "LAB 14 - CI/CD Part 1 - Amazon EC2"
-part: "CI/CD"
+part: "IaC & CI/CD"
 kind: lab
 status: done
 readingTime: 8

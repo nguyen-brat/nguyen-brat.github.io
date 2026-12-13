@@ -1,7 +1,7 @@
 ---
 section: 28
 title: "AWS Monitoring - Amazon CloudWatch & AWS CloudTrail"
-part: "Scaling & Monitoring"
+part: "Scaling, Load Balancing & Monitoring"
 kind: concept
 status: done
 readingTime: 10

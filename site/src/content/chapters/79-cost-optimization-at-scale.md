@@ -1,7 +1,7 @@
 ---
 section: 79
 title: "Cost Optimization at Scale"
-part: "Beyond the Course: Migration, Cost, Resilience & AI"
+part: "Multi-Account, Governance & Cost"
 kind: concept
 status: done
 readingTime: 11

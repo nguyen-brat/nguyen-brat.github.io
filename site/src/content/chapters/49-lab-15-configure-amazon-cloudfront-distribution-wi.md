@@ -1,7 +1,7 @@
 ---
 section: 49
 title: "LAB 15 - Configure Amazon CloudFront Distribution with Amazon S3 Origin"
-part: "Edge, AI & Multi-Account"
+part: "Edge Services"
 kind: lab
 status: done
 readingTime: 7

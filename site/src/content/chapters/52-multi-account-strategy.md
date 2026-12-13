@@ -1,7 +1,7 @@
 ---
 section: 52
 title: "Multi-Account Strategy"
-part: "Edge, AI & Multi-Account"
+part: "Multi-Account, Governance & Cost"
 kind: concept
 status: done
 readingTime: 5

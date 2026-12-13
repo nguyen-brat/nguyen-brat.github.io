@@ -1,7 +1,7 @@
 ---
 section: 47
 title: "LAB 14 - CI/CD Part 3 - Amazon ECS (Blue/Green Deployment)"
-part: "CI/CD"
+part: "IaC & CI/CD"
 kind: lab
 status: done
 readingTime: 8

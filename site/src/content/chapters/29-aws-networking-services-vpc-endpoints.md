@@ -1,7 +1,7 @@
 ---
 section: 29
 title: "AWS Networking Services - VPC Endpoints"
-part: "Advanced Networking & Data Transfer"
+part: "Advanced Networking & Hybrid"
 kind: concept
 status: done
 readingTime: 7

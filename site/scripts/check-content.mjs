@@ -24,6 +24,14 @@ for (const f of files) {
 }
 for (let n = 1; n <= 60; n++) if (!sections.has(n)) report('chapters', [`missing section ${n}`]);
 
+// every chapter must sit in exactly one topic group, or it vanishes from the sidebar
+const parts = JSON.parse(fs.readFileSync(path.join(root, 'src/data/parts.json'), 'utf8'));
+for (const n of sections) {
+  const hits = parts.filter((p) => p.sections.includes(n));
+  if (hits.length !== 1) report('parts.json', [`section ${n} is in ${hits.length} groups (need 1)`]);
+}
+for (const p of parts) for (const n of p.sections) if (!sections.has(n)) report('parts.json', [`group "${p.name}" lists missing section ${n}`]);
+
 for (const f of fs.readdirSync(extraDir).filter((x) => x.endsWith('.md'))) {
   const { data } = matter(fs.readFileSync(path.join(extraDir, f), 'utf8'));
   if (data.status === 'stub' && !allowStubs) report(f, ['status is stub']);

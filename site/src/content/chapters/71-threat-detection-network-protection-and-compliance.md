@@ -1,7 +1,7 @@
 ---
 section: 71
 title: "Threat Detection, Network Protection & Compliance"
-part: "Beyond the Course: Security & Governance"
+part: "Security & Data Protection"
 kind: concept
 status: done
 readingTime: 10

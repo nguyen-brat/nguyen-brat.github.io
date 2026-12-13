@@ -1,7 +1,7 @@
 ---
 section: 75
 title: "Hybrid Connectivity & DNS Deep Dive"
-part: "Beyond the Course: Operations, Networking & Storage"
+part: "Advanced Networking & Hybrid"
 kind: concept
 status: done
 readingTime: 11

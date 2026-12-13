@@ -1,7 +1,7 @@
 ---
 section: 51
 title: "LAB 16 - Build RAG system with Amazon Bedrock"
-part: "Edge, AI & Multi-Account"
+part: "AI & ML"
 kind: lab
 status: done
 readingTime: 7

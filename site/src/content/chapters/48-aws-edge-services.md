@@ -1,7 +1,7 @@
 ---
 section: 48
 title: "AWS Edge Services"
-part: "Edge, AI & Multi-Account"
+part: "Edge Services"
 kind: concept
 status: done
 readingTime: 9

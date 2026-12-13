@@ -1,7 +1,7 @@
 ---
 section: 31
 title: "AWS Networking Services - AWS Transit Gateway"
-part: "Advanced Networking & Data Transfer"
+part: "Advanced Networking & Hybrid"
 kind: concept
 status: done
 readingTime: 7

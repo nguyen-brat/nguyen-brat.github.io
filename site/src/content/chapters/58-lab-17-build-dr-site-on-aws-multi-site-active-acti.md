@@ -1,7 +1,7 @@
 ---
 section: 58
 title: "LAB 17 - Build DR Site on AWS - Multi-Site Active-Active Strategy"
-part: "Disaster Recovery"
+part: "Resilience, DR & Migration"
 kind: lab
 status: done
 readingTime: 8

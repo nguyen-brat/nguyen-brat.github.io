@@ -25,8 +25,8 @@ const currentSection = chapters.find((c) => c.id === current)?.data.section;
     <div class="shell">
       <nav class="side" id="side" aria-label="Chapters">
         {parts.map((p) => {
-          const items = chapters.filter((c) => c.data.section >= p.from && c.data.section <= p.to);
-          const open = currentSection !== undefined && currentSection >= p.from && currentSection <= p.to;
+          const items = p.sections.map((n) => chapters.find((c) => c.data.section === n)).filter((c) => c !== undefined);
+          const open = currentSection !== undefined && p.sections.includes(currentSection);
           return (
             <details open={open}>
               <summary>{p.name}</summary>

@@ -1,7 +1,7 @@
 ---
 section: 53
 title: "AWS Disaster Recovery"
-part: "Disaster Recovery"
+part: "Resilience, DR & Migration"
 kind: concept
 status: done
 readingTime: 8

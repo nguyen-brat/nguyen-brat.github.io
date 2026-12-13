@@ -1,7 +1,7 @@
 ---
 section: 69
 title: "Identity Deep Dive: IAM, Federation, Cognito & Directories"
-part: "Beyond the Course: Security & Governance"
+part: "Identity & Access"
 kind: concept
 status: done
 readingTime: 11

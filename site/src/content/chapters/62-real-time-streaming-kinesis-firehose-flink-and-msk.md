@@ -1,7 +1,7 @@
 ---
 section: 62
 title: "Real-time Streaming: Kinesis, Firehose, Flink & MSK"
-part: "Beyond the Course: Containers & Data"
+part: "Data & Analytics"
 kind: concept
 status: done
 readingTime: 10

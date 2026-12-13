@@ -1,7 +1,7 @@
 ---
 section: 54
 title: "LAB 17 - Build DR Site on AWS - Setup"
-part: "Disaster Recovery"
+part: "Resilience, DR & Migration"
 kind: lab
 status: done
 readingTime: 7

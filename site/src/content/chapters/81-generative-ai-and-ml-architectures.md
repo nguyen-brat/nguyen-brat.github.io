@@ -1,7 +1,7 @@
 ---
 section: 81
 title: "Generative AI & ML Architectures"
-part: "Beyond the Course: Migration, Cost, Resilience & AI"
+part: "AI & ML"
 kind: concept
 status: done
 readingTime: 12

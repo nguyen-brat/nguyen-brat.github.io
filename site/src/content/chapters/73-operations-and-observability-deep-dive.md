@@ -1,7 +1,7 @@
 ---
 section: 73
 title: "Operations & Observability Deep Dive"
-part: "Beyond the Course: Operations, Networking & Storage"
+part: "Scaling, Load Balancing & Monitoring"
 kind: concept
 status: done
 readingTime: 11

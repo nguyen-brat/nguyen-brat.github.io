@@ -1,7 +1,7 @@
 ---
 section: 72
 title: "Governance at Scale: Organizations, Control Tower, Config & Service Catalog"
-part: "Beyond the Course: Security & Governance"
+part: "Multi-Account, Governance & Cost"
 kind: concept
 status: done
 readingTime: 11

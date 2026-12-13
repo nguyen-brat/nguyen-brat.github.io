@@ -1,7 +1,7 @@
 ---
 section: 27
 title: "LAB 10 - Auto Scaling"
-part: "Scaling & Monitoring"
+part: "Scaling, Load Balancing & Monitoring"
 kind: lab
 status: done
 readingTime: 7

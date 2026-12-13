@@ -1,7 +1,7 @@
 ---
 section: 40
 title: "AWS Operation Services - IaC"
-part: "Security & Infrastructure as Code"
+part: "IaC & CI/CD"
 kind: concept
 status: done
 readingTime: 5

@@ -1,7 +1,7 @@
 ---
 section: 50
 title: "AWS ML/AI Services"
-part: "Edge, AI & Multi-Account"
+part: "AI & ML"
 kind: concept
 status: done
 readingTime: 6

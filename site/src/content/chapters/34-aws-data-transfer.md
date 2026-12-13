@@ -2,7 +2,7 @@
 
 section: 34
 title: "AWS Data Transfer"
-part: "Advanced Networking & Data Transfer"
+part: "Advanced Networking & Hybrid"
 kind: concept
 status: done
 readingTime: 8

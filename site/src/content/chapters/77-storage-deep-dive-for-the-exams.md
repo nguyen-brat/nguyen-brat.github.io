@@ -1,7 +1,7 @@
 ---
 section: 77
 title: "Storage Deep Dive for the Exams"
-part: "Beyond the Course: Operations, Networking & Storage"
+part: "Storage"
 kind: concept
 status: done
 readingTime: 11

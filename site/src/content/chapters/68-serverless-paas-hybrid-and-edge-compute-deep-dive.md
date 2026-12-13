@@ -1,7 +1,7 @@
 ---
 section: 68
 title: "Serverless, PaaS, Hybrid & Edge Compute Deep Dive"
-part: "Beyond the Course: Integration & Compute"
+part: "Serverless & Messaging"
 kind: concept
 status: done
 readingTime: 11

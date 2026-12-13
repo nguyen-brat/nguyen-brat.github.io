@@ -1,7 +1,7 @@
 ---
 section: 65
 title: "Purpose-built Databases & Advanced Database Patterns"
-part: "Beyond the Course: Containers & Data"
+part: "Databases"
 kind: concept
 status: done
 readingTime: 11
