@@ -1,7 +1,7 @@
 ---
 section: 66
 title: "Workflows & Application Integration Deep Dive"
-part: "Exam Extras: Integration & Compute"
+part: "Beyond the Course: Integration & Compute"
 kind: concept
 status: done
 readingTime: 11

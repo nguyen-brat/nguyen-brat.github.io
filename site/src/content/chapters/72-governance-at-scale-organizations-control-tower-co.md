@@ -1,7 +1,7 @@
 ---
 section: 72
 title: "Governance at Scale: Organizations, Control Tower, Config & Service Catalog"
-part: "Exam Extras: Security & Governance"
+part: "Beyond the Course: Security & Governance"
 kind: concept
 status: done
 readingTime: 11

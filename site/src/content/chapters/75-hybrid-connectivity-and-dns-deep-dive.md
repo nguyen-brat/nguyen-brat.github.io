@@ -1,7 +1,7 @@
 ---
 section: 75
 title: "Hybrid Connectivity & DNS Deep Dive"
-part: "Exam Extras: Operations, Networking & Storage"
+part: "Beyond the Course: Operations, Networking & Storage"
 kind: concept
 status: done
 readingTime: 11

@@ -1,7 +1,7 @@
 ---
 section: 63
 title: "Data Warehouse, Search & BI: Redshift, OpenSearch, EMR, Quick"
-part: "Exam Extras: Containers & Data"
+part: "Beyond the Course: Containers & Data"
 kind: concept
 status: done
 readingTime: 11

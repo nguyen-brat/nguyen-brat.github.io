@@ -1,7 +1,7 @@
 ---
 section: 68
 title: "Serverless, PaaS, Hybrid & Edge Compute Deep Dive"
-part: "Exam Extras: Integration & Compute"
+part: "Beyond the Course: Integration & Compute"
 kind: concept
 status: done
 readingTime: 11

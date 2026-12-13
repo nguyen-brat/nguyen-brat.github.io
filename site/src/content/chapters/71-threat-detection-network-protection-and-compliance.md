@@ -1,7 +1,7 @@
 ---
 section: 71
 title: "Threat Detection, Network Protection & Compliance"
-part: "Exam Extras: Security & Governance"
+part: "Beyond the Course: Security & Governance"
 kind: concept
 status: done
 readingTime: 10

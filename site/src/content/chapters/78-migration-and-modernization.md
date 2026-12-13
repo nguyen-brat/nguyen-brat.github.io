@@ -1,7 +1,7 @@
 ---
 section: 78
 title: "Migration & Modernization"
-part: "Exam Extras: Migration, Cost, Resilience & AI"
+part: "Beyond the Course: Migration, Cost, Resilience & AI"
 kind: concept
 status: done
 readingTime: 10

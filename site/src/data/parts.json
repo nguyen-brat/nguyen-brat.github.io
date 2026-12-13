@@ -13,9 +13,9 @@
   { "name": "Edge, AI & Multi-Account", "from": 48, "to": 52 },
   { "name": "Disaster Recovery", "from": 53, "to": 58 },
   { "name": "Capstone & Exam Prep", "from": 59, "to": 60 },
-  { "name": "Exam Extras: Containers & Data", "from": 61, "to": 65 },
-  { "name": "Exam Extras: Integration & Compute", "from": 66, "to": 68 },
-  { "name": "Exam Extras: Security & Governance", "from": 69, "to": 72 },
-  { "name": "Exam Extras: Operations, Networking & Storage", "from": 73, "to": 77 },
-  { "name": "Exam Extras: Migration, Cost, Resilience & AI", "from": 78, "to": 82 }
+  { "name": "Beyond the Course: Containers & Data", "from": 61, "to": 65 },
+  { "name": "Beyond the Course: Integration & Compute", "from": 66, "to": 68 },
+  { "name": "Beyond the Course: Security & Governance", "from": 69, "to": 72 },
+  { "name": "Beyond the Course: Operations, Networking & Storage", "from": 73, "to": 77 },
+  { "name": "Beyond the Course: Migration, Cost, Resilience & AI", "from": 78, "to": 82 }
 ]

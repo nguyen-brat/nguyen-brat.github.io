@@ -1,7 +1,7 @@
 ---
 section: 80
 title: "Resilience Engineering & Multi-Region Architecture"
-part: "Exam Extras: Migration, Cost, Resilience & AI"
+part: "Beyond the Course: Migration, Cost, Resilience & AI"
 kind: concept
 status: done
 readingTime: 11

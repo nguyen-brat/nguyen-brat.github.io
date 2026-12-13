@@ -1,7 +1,7 @@
 ---
 section: 70
 title: "Data Protection: KMS, CloudHSM, Secrets & Encryption Patterns"
-part: "Exam Extras: Security & Governance"
+part: "Beyond the Course: Security & Governance"
 kind: concept
 status: done
 readingTime: 11

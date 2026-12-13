@@ -1,7 +1,7 @@
 ---
 section: 82
 title: "Exam Map: SAA-C03 & SAP-C03 Coverage"
-part: "Exam Extras: Migration, Cost, Resilience & AI"
+part: "Beyond the Course: Migration, Cost, Resilience & AI"
 kind: intro
 status: done
 readingTime: 8
@@ -37,11 +37,11 @@ This page is your checklist. Chapters 1–60 follow the Udemy course. Chapters 6
 ```mermaid
 flowchart LR
   C["Course chapters 1-60"] --> SAA["SAA-C03 (Associate)"]
-  X["Exam extras 61-81"] --> SAA
+  X["Beyond the course 61-81"] --> SAA
   SAA --> SAP["SAP-C03 (Professional)"]
   X --> SAP
 ```
-*Course chapters give the base. The extras fill the gaps for both exams.*
+*Course chapters give the base. Chapters 61-81 cover what the course does not, for both exams.*
 
 ## Key concepts
 
@@ -240,13 +240,13 @@ pie title SAP-C03 domain weights
 flowchart TD
   A["1. Course 1-60"] --> B["2. Exam prep 60 + practice test"]
   B --> C["3. SAA-C03"]
-  C --> D["4. Extras 61-81"]
+  C --> D["4. Beyond the course 61-81"]
   D --> E["5. SAP-C03 practice tests"]
   E --> F["6. SAP-C03"]
 ```
 *For SAA, read 61–81 lightly, focusing on the "Exam traps" lists. For SAP, read them all.*
 
-- **SAA only:** chapters 1–60, then from the extras read 61, 62, 63, 65, 66, 67, 69, 70, 71, 77 (cover the services in the table marked SAA).
+- **SAA only:** chapters 1–60, then from chapters 61-81 read 61, 62, 63, 65, 66, 67, 69, 70, 71, 77 (cover the services in the table marked SAA).
 - **SAP:** everything. Spend the most time on 69–76 (governance, security and networking at scale), 78 (migration), 80 (resilience) and 81 (AI).
 
 ## Cheat sheet
@@ -255,7 +255,7 @@ flowchart TD
 - SAA-C03: 50 scored questions, pass at 720, Secure is 30%.
 - SAP-C03: 65 scored questions, pass at 750, Security and governance is 25%.
 - "Exam: SAA" in the table means SAP-C03 dropped the service, but SAA-C03 still lists it.
-- Each extras chapter ends **Job notes** with an **Exam traps** list. Reread those the day before the exam.
+- Each chapter from 61 to 81 ends **Job notes** with an **Exam traps** list. Reread those the day before the exam.
 - AWS can change the in-scope lists at any time. Check the guides below before you book.
 
 ## AWS docs

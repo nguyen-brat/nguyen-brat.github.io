@@ -1,7 +1,7 @@
 ---
 section: 79
 title: "Cost Optimization at Scale"
-part: "Exam Extras: Migration, Cost, Resilience & AI"
+part: "Beyond the Course: Migration, Cost, Resilience & AI"
 kind: concept
 status: done
 readingTime: 11

@@ -1,7 +1,7 @@
 ---
 section: 76
 title: "Multi-VPC, Edge & Global Network Design"
-part: "Exam Extras: Operations, Networking & Storage"
+part: "Beyond the Course: Operations, Networking & Storage"
 kind: concept
 status: done
 readingTime: 11

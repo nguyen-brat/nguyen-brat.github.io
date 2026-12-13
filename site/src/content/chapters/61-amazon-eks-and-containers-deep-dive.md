@@ -1,7 +1,7 @@
 ---
 section: 61
 title: "Amazon EKS & Containers Deep Dive"
-part: "Exam Extras: Containers & Data"
+part: "Beyond the Course: Containers & Data"
 kind: concept
 status: done
 readingTime: 11
